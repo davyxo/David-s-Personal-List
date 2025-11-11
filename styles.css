@@ -1,0 +1,227 @@
+body {background-color: antiquewhite;}
+
+
+
+
+
+
+
+
+/* The Main Section */
+
+
+/* Importing Roboto font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+
+/* Basic styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header styles */
+.index-h1, .index-h2, .index-h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+/* Main container */
+.main-index-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual icon container */
+.icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icon a {
+    text-decoration: none;
+    color: black;
+    display: flex;
+}
+
+/* Minimal reset */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;padding:0}
+
+:root{
+  --bg:#f6f6f5;
+  --card:#ffffff;
+  --muted:#263238;
+  --accent:#1575EA;
+  --gap:18px;
+  --max-width:1100px;
+}
+
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  color:var(--muted);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+:root{
+  --thumb-height: 240px; /* default thumbnail height, easy to tweak */
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:transparent;padding:18px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand h1{font-size:20px;margin:0;color:var(--muted)}
+.brand .tag{font-size:13px;color:rgba(0,0,0,0.6);margin-top:4px}
+.main-nav{display:flex;gap:14px}
+.nav-link{color:rgba(0,0,0,0.7);text-decoration:none;font-weight:600}
+.nav-link:hover{color:var(--accent)}
+
+/* Hero */
+.hero{padding:36px 0}
+.hero-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hero-copy{flex:1}
+.hero-title{font-size:28px;margin:0 0 8px}
+.hero-sub{color:rgba(0,0,0,0.7);margin:0 0 12px}
+.muted{font-size:13px;color:rgba(0,0,0,0.5)}
+.hero-actions{display:flex;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;border:1px solid transparent;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{opacity:.95}
+.btn:not(.primary){background:transparent;border:1px solid rgba(0,0,0,0.06)}
+
+/* Cards grid */
+.links-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:30px 0}
+.card{background:var(--card);border-radius:12px;padding:18px;text-align:center;text-decoration:none;color:inherit;box-shadow:0 6px 20px rgba(16,24,40,0.06);transition:transform .18s ease,box-shadow .18s ease}
+.card img{width:100%;height:160px;object-fit:contain;border-radius:8px;background:linear-gradient(180deg,#fff,#f7f9fb)}
+.card h3{margin:12px 0 6px;font-size:18px}
+.card-sub{font-size:13px;color:rgba(0,0,0,0.6)}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(16,24,40,0.12)}
+
+/* contact */
+.contact{padding:26px 0;border-top:1px solid rgba(0,0,0,0.04);margin-top:20px;text-align:center}
+
+/* Footer */
+.site-footer{background:transparent;padding:20px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.footer-inner small{color:rgba(0,0,0,0.6)}
+.social{display:flex;gap:10px}
+.icon-link{color:rgba(0,0,0,0.7);text-decoration:none;font-size:14px}
+
+/* Video / list pages: flexbox layout with 4 cards per row (rogerebert-style inspiration) */
+.main-video-div{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  padding:24px 0;
+  justify-content:flex-start;
+}
+
+/* Each card: use a fixed flex-basis so we get 4 per row on larger viewports */
+.main-video-div .video-div{
+  flex:0 0 calc(25% - 13.5px);
+  box-sizing:border-box;
+  background:var(--card);
+  border-radius:10px;
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(16,24,40,0.06);
+  transition:transform .4s ease,box-shadow .4s ease,opacity .4s ease;
+  opacity:0;
+  transform:translateY(14px);
+  min-width:160px;
+}
+
+.main-video-div .video-div.in-view{opacity:1;transform:none}
+
+.main-video-div .video-div .thumb{width:100%;height:var(--thumb-height);border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#f7f9fb);}
+/* Make poster images fill the thumb area consistently */
+.main-video-div .video-div img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.main-video-div .video-div p{margin-top:10px;font-weight:600}
+
+/* Make the thumb area clickable and give a clear hover state */
+.main-video-div .video-div{cursor:default}
+.main-video-div .video-div .thumb-link{display:block;width:100%;height:100%}
+.main-video-div .video-div:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(16,24,40,0.12)}
+
+    
+/* Homepage: simple 4-up index grid with product-style cards
+   Apply same layout to .main-video-div and .pro-container so all images across the site
+   use the e-commerce "product" card look (equal-sized images, bottom-centered captions). */
+
+/* Shared container: behaves like the e-commerce .pro-container */
+.index-grid, .pro-container, .main-video-div {
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  justify-content:space-between;
+  max-width:var(--max-width);
+  margin:40px auto;
+  padding:20px;
+  box-sizing:border-box;
+}
+
+/* Card (applies to index cards and existing .video-div items) */
+.index-card, .pro, .main-video-div .video-div {
+  width:23%;
+  min-width:220px;
+  padding:10px 12px;
+  border:1px solid #cce7d0;
+  border-radius:12px;
+  cursor:pointer;
+  box-shadow:0 8px 30px rgba(0,0,0,0.04);
+  margin:12px 0;
+  transition:transform .18s ease,box-shadow .18s ease;
+  position:relative;
+  background:var(--card);
+  overflow:hidden;
+  text-decoration:none;
+  color:inherit;
+}
+
+.index-card:hover, .pro:hover, .main-video-div .video-div:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(16,24,40,0.12)}
+
+/* Image wrapper and image sizing use the shared thumb height variable */
+.index-card .img-wrap, .main-video-div .video-div .thumb, .pro img {width:100%;height:var(--thumb-height);overflow:hidden;border-radius:8px;display:block}
+.index-card img, .main-video-div .video-div img, .pro img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+
+/* captions (product-style) are placed below the image; styling applied later */
+
+/* Responsive: 2 columns under 900px, 1 column under 480px */
+@media (max-width: 900px){
+  .index-grid, .pro-container, .main-video-div{justify-content:center}
+  .index-card, .pro, .main-video-div .video-div{flex:0 0 calc(50% - 12px);width:auto}
+  :root{--thumb-height:220px}
+}
+@media (max-width: 480px){
+  .index-card, .pro, .main-video-div .video-div{flex:0 0 100%;min-width:0}
+  .index-card .img-wrap, .main-video-div .video-div .thumb{height:180px}
+  :root{--thumb-height:180px}
+}
+  /* place caption below the image (product-style) */
+  .index-card .caption, .main-video-div .video-div p {
+    position:static;
+    padding:12px 8px;
+    background:transparent;
+    color:var(--muted);
+    font-weight:700;
+    text-align:center;
+    margin:0;
+  }
+
+/* ensure titles under product cards wrap and don't overflow */
+.main-video-div .video-div p, .index-card .caption, .pro .des h5 {white-space:normal;overflow-wrap:break-word}
+

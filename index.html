@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>David Felix — Personal Lists</title>
+  <!-- Use Poppins for a clean, modern look -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>David Felix</h1>
+        <p class="tag">Curated lists of movies, TV shows & music</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Simplified landing: four representative images (Movies, TV Shows, Songs, Music Albums) -->
+    <section class="index-grid container" aria-label="Sections">
+      <a class="index-card" href="./movies.html">
+        <div class="img-wrap">
+          <img src="./icons/movies-icon.png" alt="Movies" loading="lazy" decoding="async">
+        </div>
+        <div class="caption">Movies</div>
+      </a>
+
+      <a class="index-card" href="./tv-shows.html">
+        <div class="img-wrap">
+          <img src="./icons/tv-shows-icon.jpg" alt="TV Shows" loading="lazy" decoding="async">
+        </div>
+        <div class="caption">TV Shows</div>
+      </a>
+
+      <a class="index-card" href="./songs.html">
+        <div class="img-wrap">
+          <img src="./icons/songs-icon.jpg" alt="Songs" loading="lazy" decoding="async">
+        </div>
+        <div class="caption">Songs</div>
+      </a>
+
+      <a class="index-card" href="./music-albums.html">
+        <div class="img-wrap">
+          <img src="./icons/music-albums-icon.png" alt="Music Albums" loading="lazy" decoding="async">
+        </div>
+        <div class="caption">Music Albums</div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; <span id="copyright-year"></span> David Felix</small>
+    </div>
+  </footer>
+</body>
+
+</html>
